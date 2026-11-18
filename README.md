@@ -22,6 +22,47 @@
 
 <br>
 
+# 🛠️ TECH STACK
+
+The projects in my portfolio span web apps, native iOS, serverless APIs, and browser automation.
+
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=rounded-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=rounded-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=rounded-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=rounded-square&logo=swift&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=rounded-square&logo=html5&logoColor=white)
+
+
+### Frontend, iOS and UI/UX
+![React](https://img.shields.io/badge/React-61DAFB?style=rounded-square&logo=react&logoColor=111)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=rounded-square&logo=css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=rounded-square&logo=vite&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-FF5A5F?style=rounded-square&logo=swift&logoColor=white)
+![Core Location](https://img.shields.io/badge/Core_Location-111111?style=rounded-square&logo=apple&logoColor=white)
+
+
+### APIs, Backend, and AI
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=rounded-square&logo=nodedotjs&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=rounded-square&logo=npm&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=rounded-square&logo=cloudflareworkers&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-111827?style=rounded-square)
+![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=rounded-square&logo=huggingface&logoColor=111)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=rounded-square)
+
+### Testing and delivery
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=rounded-square&logo=vitest&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=rounded-square&logo=eslint&logoColor=white)
+![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=rounded-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=rounded-square&logo=githubactions&logoColor=white)
+
+### Browser and automation
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions_MV3-4285F4?style=rounded-square&logo=googlechrome&logoColor=white)
+![Tampermonkey](https://img.shields.io/badge/Tampermonkey-00485B?style=rounded-square&logo=tampermonkey&logoColor=white)
+![Web Workers](https://img.shields.io/badge/Web_Workers-111827?style=rounded-square&logo=webworkers&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=rounded-square&logo=webgl&logoColor=white)
+![Browser APIs](https://img.shields.io/badge/Browser_APIs-111827?style=rounded-square)
+
 ## ⚡ Selected projects
 
 ### 🩺 [Pharmacy Finder](https://hiltunenjuho.github.io/nearest-pharmacy-web/)
@@ -42,7 +83,7 @@ A personal portfolio and profile site with a strong brand direction, interactive
 
 ### 🧩 Workflow tooling and automation
 
-I also build browser tools, automation scripts, and workflow improvements for business and digital operations.
+I build browser tools and automation for repetitive workflows. My [Sales Workflow Toolkits](https://github.com/juhohiltunenn/01-Sales-Workflow-Toolkits) include Chrome and Edge Manifest V3 extensions, Tampermonkey userscripts, bookmarklets, and custom CSS, using browser APIs to connect page-specific tasks.
 
 ## Project screenshots
 
@@ -58,28 +99,8 @@ I also build browser tools, automation scripts, and workflow improvements for bu
 </p>
 <p align="center"><em>Portfolio homepage and Knowdium's English-language home page.</em></p>
 
-## 🛠️ My toolkit
 
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frontend / product**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-FF5A5F?style=flat-square&logo=swift&logoColor=white)
-
-**Backend / workflow**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-111827?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+Across web projects, I use browser geolocation, local/session storage, DOM APIs, `MutationObserver`, Web Workers, and WebGL where needed. The iOS app uses Core Location, URLSession, and Swift Package Manager. My API integrations include Google Places and The Trivia API, with a Cloudflare Worker backend for Pharmacy Finder and Transformers.js running Helsinki-NLP OPUS-MT translation models locally in the browser. The browser toolkits also use clipboard and extension APIs, plus jsPDF in one userscript.
 
 ## 🧠 Engineering approach
 
