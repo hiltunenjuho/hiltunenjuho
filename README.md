@@ -27,41 +27,42 @@
 The projects in my portfolio span web apps, native iOS, serverless APIs, and browser automation.
 
 ### Languages
+![C%23](https://img.shields.io/badge/C%23-68217A?style=rounded-square&logo=csharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=rounded-square&logo=javascript&logoColor=111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=rounded-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=rounded-square&logo=python&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=rounded-square&logo=swift&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=rounded-square&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=rounded-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-8B949E?style=rounded-square)
 
-
-### Frontend, iOS and UI/UX
+### Frontend and mobile
 ![React](https://img.shields.io/badge/React-61DAFB?style=rounded-square&logo=react&logoColor=111)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=rounded-square&logo=css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=rounded-square&logo=vite&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-FF5A5F?style=rounded-square&logo=swift&logoColor=white)
-![Core Location](https://img.shields.io/badge/Core_Location-111111?style=rounded-square&logo=apple&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=rounded-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=rounded-square&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=rounded-square&logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=rounded-square&logo=pwa&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=rounded-square&logo=reactrouter&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=rounded-square&logo=swift&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=rounded-square&logo=reactquery&logoColor=white)
 
+### Backend and APIs
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=rounded-square&logo=nodedotjs&logoColor=white)
+![Google OAuth 2.0](https://img.shields.io/badge/Google_OAuth_2.0-4285F4?style=rounded-square&logo=google&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=rounded-square&logo=openapiinitiative&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-26A69A?style=rounded-square)
 
-### APIs, Backend, and AI
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=rounded-square&logo=nodedotjs&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=rounded-square&logo=npm&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=rounded-square&logo=cloudflareworkers&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-111827?style=rounded-square)
-![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=rounded-square&logo=huggingface&logoColor=111)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=rounded-square)
+### Data and databases
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=rounded-square&logo=postgresql&logoColor=white)
 
-### Testing and delivery
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=rounded-square&logo=vitest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=rounded-square&logo=eslint&logoColor=white)
+### Testing and tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=rounded-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=rounded-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-F0F6FC?style=rounded-square&logo=github&logoColor=181717)
 ![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=rounded-square&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=rounded-square&logo=githubactions&logoColor=white)
-
-### Browser and automation
-![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions_MV3-4285F4?style=rounded-square&logo=googlechrome&logoColor=white)
-![Tampermonkey](https://img.shields.io/badge/Tampermonkey-00485B?style=rounded-square&logo=tampermonkey&logoColor=white)
-![Web Workers](https://img.shields.io/badge/Web_Workers-111827?style=rounded-square&logo=webworkers&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=rounded-square&logo=webgl&logoColor=white)
-![Browser APIs](https://img.shields.io/badge/Browser_APIs-111827?style=rounded-square)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
 
 ## ⚡ Selected projects
 
