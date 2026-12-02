@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.png" alt="Juho Hiltunen — building useful software" width="100%">
 
   <h1>Hello, I'm Juho 👋</h1>
-  <h3>Software developer · Web apps · Automation</h3>
+  <h3>Full-Stack Developer · Web apps · Automation</h3>
 
   <p>
     I build web applications and workflow tools with a focus on clear requirements,<br>
