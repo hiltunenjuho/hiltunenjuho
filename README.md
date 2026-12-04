@@ -2,11 +2,10 @@
   <img src="./assets/profile-banner.png" alt="Juho Hiltunen — building useful software" width="100%">
 
   <h1>Hello, I'm Juho 👋</h1>
-  <h3>Full-Stack Developer · Web apps · Automation</h3>
+  <h3>Full-Stack Software Developer · Web apps · Automation</h3>
 
   <p>
-    I build web applications and workflow tools with a focus on clear requirements,<br>
-    reliable behavior, and maintainable code.
+    Full-Stack Software Developer with a proven track record of solving real-world business problems, automating workflows, and shipping end-to-end applications. Experienced in building responsive frontends, backend APIs, and AI-assisted integrations using TypeScript, React, C#, .NET, Python, and PostgreSQL. Combines strong business understanding with disciplined execution to turn operational bottlenecks into clean, maintainable software.
   </p>
 
   <a href="https://hiltunenjuho.github.io/">
