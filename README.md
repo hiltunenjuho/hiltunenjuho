@@ -91,10 +91,12 @@ The projects in my portfolio span web apps, native iOS, APIs, AI integrations, a
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logoColor=111)
 
 ### AI and automation
 
 ![LLM integrations](https://img.shields.io/badge/LLM_Integrations-412991?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
 ![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Web Workers](https://img.shields.io/badge/Web_Workers-3178C6?style=flat-square)
 ![Browser extensions](https://img.shields.io/badge/Browser_Extensions-4285F4?style=flat-square)
@@ -112,10 +114,16 @@ The projects in my portfolio span web apps, native iOS, APIs, AI integrations, a
 ![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=111)
 
 🛠️ **Currently expanding into:** Java · Kotlin · Go · Angular · Vue
 
 ## 📸 Project screenshots
+
+<p align="center">
+  <img src="./assets/screenshots/shifty-demo.png" alt="Shifty shift-planning demo" width="100%">
+</p>
+<p align="center"><em>Shifty’s role-based shift-planning demo with AI-assisted scheduling.</em></p>
 
 <p align="center">
   <img src="./assets/screenshots/pharmacy-finder-dark.png" alt="Pharmacy Finder web app in dark theme" width="49%">
