@@ -1,11 +1,15 @@
 <div align="center">
   <img src="./assets/profile-banner.png" alt="Juho Hiltunen — building useful software" width="100%">
 
-  <h1>Hello, I'm Juho 👋</h1>
-  <h3>Full-Stack Software Developer · Web apps · Automation</h3>
+  <h1>Hi, I'm Juho 👋</h1>
+  <h3>AI-Native Full-Stack Developer · Business Automation · AI-Integrated Software</h3>
 
   <p>
-    Full-Stack Software Developer with a proven track record of solving real-world business problems, automating workflows, and shipping end-to-end applications. Experienced in building responsive frontends, backend APIs, and AI-assisted integrations using TypeScript, React, C#, .NET, Python, and PostgreSQL. Combines strong business understanding with disciplined execution to turn operational bottlenecks into clean, maintainable software.
+    I build quality software that cuts manual work and delivers measurable business value. I combine AI-native full-stack development with commercial experience to turn real user and business needs into reliable, maintainable software.
+  </p>
+
+  <p>
+    In my current role, I’ve built tools that modernize CRM workflows, automate data transfers, integrate AI with new and legacy systems, and connect services through APIs. They save an estimated 30–60 minutes of manual work daily, with an estimated annual business impact of approximately €500,000.
   </p>
 
   <a href="https://hiltunenjuho.github.io/">
@@ -21,92 +25,116 @@
 
 <br>
 
-# 🛠️ TECH STACK
+## 🚀 What I have built
 
-The projects in my portfolio span web apps, native iOS, serverless APIs, and browser automation.
+I work end to end: planning architecture, building and integrating features, testing, deploying, debugging, and maintaining software. I build AI capabilities directly into applications and development workflows, including LLM integrations, agent orchestration, harnesses, and multi-model workflows. I balance quality, speed, and cost, and test and audit AI-generated code.
 
-### Languages
-![C%23](https://img.shields.io/badge/C%23-68217A?style=rounded-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=rounded-square&logo=javascript&logoColor=111)
-![Python](https://img.shields.io/badge/Python-3776AB?style=rounded-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=rounded-square&logo=swift&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=rounded-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-8B949E?style=rounded-square)
+### 🧩 Business tools and workflow automation
 
-### Frontend and mobile
-![React](https://img.shields.io/badge/React-61DAFB?style=rounded-square&logo=react&logoColor=111)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=rounded-square&logo=vite&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=rounded-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=rounded-square&logo=css&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=rounded-square&logo=tailwindcss&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=rounded-square&logo=pwa&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=rounded-square&logo=reactrouter&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=rounded-square&logo=swift&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=rounded-square&logo=reactquery&logoColor=white)
+I build CRM enhancements, browser extensions, userscripts, and integrations that reduce repetitive work and connect systems. Examples include Manifest V3 extensions, DOM automation, bookmarklets, and AI-supported voice-to-structured-data workflows.
 
-### Backend and APIs
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=rounded-square&logo=nodedotjs&logoColor=white)
-![Google OAuth 2.0](https://img.shields.io/badge/Google_OAuth_2.0-4285F4?style=rounded-square&logo=google&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=rounded-square&logo=openapiinitiative&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-26A69A?style=rounded-square)
+### ⚡ [Shifty](https://shifty-demo.onrender.com/)
 
-### Data and databases
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=rounded-square&logo=postgresql&logoColor=white)
-
-### Testing and tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=rounded-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=rounded-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-F0F6FC?style=rounded-square&logo=github&logoColor=181717)
-![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=rounded-square&logo=cloudflare&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=rounded-square&logo=dotnet&logoColor=white)
-
-## ⚡ Selected projects
+A full-stack technical demo built with React, TypeScript, and a C#/.NET API. It includes PostgreSQL, authentication, workspace isolation, AI-powered suggestions with validation and user approval, and Playwright testing.
+- [GitHub repository](https://github.com/hiltunenjuho/shifty-demo)
 
 ### 🩺 [Pharmacy Finder](https://hiltunenjuho.github.io/nearest-pharmacy-web/)
 
-A pharmacy finder project with a live web demo and SwiftUI iOS source. It uses device location to show up to 10 pharmacies within 50 km, ranked by distance. The interfaces support Finnish and English and follow system appearance by default, with manual light/dark controls.
+A location-based pharmacy finder with a live web app and a native iOS app. The web app uses React, TypeScript, and Vite; the iOS app uses SwiftUI. Both connect to Google Places through a Cloudflare Workers API.
+- Web app: [GitHub repository](https://github.com/hiltunenjuho/nearest-pharmacy-web)
+- iOS app: [GitHub repository](https://github.com/hiltunenjuho/nearest-pharmacy-ios)
 
-- Web app: [GitHub repo](https://github.com/hiltunenjuho/nearest-pharmacy-web)
-- iOS SwiftUI source: [GitHub repo](https://github.com/hiltunenjuho/nearest-pharmacy-ios)
-- Live demo: [Open the app](https://hiltunenjuho.github.io/nearest-pharmacy-web/)
+### 🧠 [Knowdium!](https://hiltunenjuho.github.io/knowdium/)
 
-### 🧠 [knowdium!](https://hiltunenjuho.github.io/knowdium/)
+A multilingual trivia game built with React, TypeScript, Vite, and CSS. It has three game modes and supports English, Finnish, and Russian. Transformers.js and Web Workers run question translations locally in the browser.
+- [GitHub repository](https://github.com/hiltunenjuho/knowdium)
 
-A playable trivia game built with **React, TypeScript, Vite, and CSS**. It offers three game modes, English, Finnish and Russian interfaces, and optional in-browser question translation. [Source code](https://github.com/hiltunenjuho/knowdium).
+### ✨ [Personal portfolio](https://hiltunenjuho.github.io/)
 
-### ✨ [Personal portfolio website](https://hiltunenjuho.github.io/)
+A bilingual React and TypeScript website presenting selected projects, experience, and ways to get in touch.
+- [GitHub repository](https://github.com/hiltunenjuho/hiltunenjuho.github.io)
 
-A personal portfolio and profile site with a strong brand direction, interactive layouts, and a clean front-end experience.
+## 🛠️ Tech stack
 
-### 🧩 Workflow tooling and automation
+The projects in my portfolio span web apps, native iOS, APIs, AI integrations, and browser automation.
 
-I build browser tools and automation for repetitive workflows. My [Sales Workflow Toolkits](https://github.com/juhohiltunenn/01-Sales-Workflow-Toolkits) include Chrome and Edge Manifest V3 extensions, Tampermonkey userscripts, bookmarklets, and custom CSS, using browser APIs to connect page-specific tasks.
+### Languages
 
-## Project screenshots
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-8B949E?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+
+### Frontend and mobile
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+
+### Backend, APIs, and data
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-26A69A?style=flat-square)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+### AI and automation
+
+![LLM integrations](https://img.shields.io/badge/LLM_Integrations-412991?style=flat-square)
+![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Web Workers](https://img.shields.io/badge/Web_Workers-3178C6?style=flat-square)
+![Browser extensions](https://img.shields.io/badge/Browser_Extensions-4285F4?style=flat-square)
+![Manifest V3](https://img.shields.io/badge/Manifest_V3-34A853?style=flat-square)
+![DOM automation](https://img.shields.io/badge/DOM_Automation-6C757D?style=flat-square)
+
+### Testing, tools, and delivery
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+🛠️ **Currently expanding into:** Java · Kotlin · Go · Angular · Vue
+
+## 📸 Project screenshots
 
 <p align="center">
   <img src="./assets/screenshots/pharmacy-finder-dark.png" alt="Pharmacy Finder web app in dark theme" width="49%">
   <img src="./assets/screenshots/pharmacy-finder-light.png" alt="Pharmacy Finder web app in light theme" width="49%">
 </p>
-<p align="center"><em>Pharmacy Finder's desktop web demo in both themes.</em></p>
+<p align="center"><em>Pharmacy Finder’s desktop web app in dark and light themes.</em></p>
 
 <p align="center">
   <img src="./assets/screenshots/portfolio-home.png" alt="Portfolio website desktop homepage" width="49%">
-  <img src="./assets/screenshots/knowdium-home.png" alt="Knowdium's English-language desktop home page" width="49%">
+  <img src="./assets/screenshots/knowdium-home.png" alt="Knowdium’s English-language desktop home page" width="49%">
 </p>
-<p align="center"><em>Portfolio homepage and Knowdium's English-language home page.</em></p>
+<p align="center"><em>Portfolio homepage and Knowdium’s English-language home page.</em></p>
 
+## 🧠 How I work
 
-Across web projects, I use browser geolocation, local/session storage, DOM APIs, `MutationObserver`, Web Workers, and WebGL where needed. The iOS app uses Core Location, URLSession, and Swift Package Manager. My API integrations include Google Places and The Trivia API, with a Cloudflare Worker backend for Pharmacy Finder and Transformers.js running Helsinki-NLP OPUS-MT translation models locally in the browser. The browser toolkits also use clipboard and extension APIs, plus jsPDF in one userscript.
-
-## 🧠 Engineering approach
-
-- Clarify requirements and constraints before implementation
-- Keep changes scoped, testable, and maintainable
-- Document important decisions and trade-offs
+- I understand the user, workflow, and constraints before choosing an implementation.
+- I turn complex problems into scoped, testable, maintainable software.
+- I take ownership from architecture and implementation through testing, deployment, and maintenance.
+- I use AI tools deliberately, review and test generated code, and balance speed, quality, and cost.
 
 ## 🌍 Languages
 
@@ -114,11 +142,12 @@ Finnish · English · Russian
 
 <div align="center">
 
-### Let’s build something useful. 💬
+### Building something useful? Let’s talk.
 
 [🌐 Portfolio](https://hiltunenjuho.github.io/) ·
 [💼 LinkedIn](https://www.linkedin.com/in/hiltunenjuho/) ·
 [✉️ Email](mailto:juho.m.hiltunen@gmail.com)
 
-  <img src="./assets/logo_transparent_corners.png" alt="logo" width="120">
+<img src="./assets/logo_transparent_corners.png" alt="Juho Hiltunen logo" width="120">
+
 </div>
