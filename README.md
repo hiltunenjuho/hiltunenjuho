@@ -21,7 +21,7 @@
 
 ## 🛠️ <strong>Tech stack</strong>
 
-<table align="center" width="75%">
+<table width="100%">
   <tr>
     <td width="33.33%" valign="top">
       <h3>Languages</h3>
@@ -49,9 +49,8 @@
     </td>
     <td width="33.33%" valign="top">
       <h3>Testing, tools, and delivery</h3>
-      <img src="./badges/docker.svg" alt="Docker">
+      <img src="./badges/docker.svg" alt="Docker"> <img src="./badges/github-actions.svg" alt="GitHub Actions"><br>
       <img src="./badges/git.svg" alt="Git">
-      <img src="./badges/github-actions.svg" alt="GitHub Actions"><br>
       <img src="./badges/vitest.svg" alt="Vitest">
       <img src="./badges/playwright.svg" alt="Playwright">
       <img src="./badges/eslint.svg" alt="ESLint"><br>
@@ -66,10 +65,9 @@
       <h3>Frontend and mobile</h3>
       <img src="./badges/react.svg" alt="React">
       <img src="./badges/vite.svg" alt="Vite">
-      <img src="./badges/tailwind-css.svg" alt="Tailwind CSS"><br>
-      <img src="./badges/pwa.svg" alt="PWA">
-      <img src="./badges/swiftui.svg" alt="SwiftUI">
-      <img src="./badges/webgl.svg" alt="WebGL"><br>
+      <img src="./badges/swiftui.svg" alt="SwiftUI"><br>
+      <img src="./badges/tailwind-css.svg" alt="Tailwind CSS"> <img src="./badges/pwa.svg" alt="PWA"><br>
+      <img src="./badges/webgl.svg" alt="WebGL">
       <img src="./badges/react-router.svg" alt="React Router">
       <img src="./badges/tanstack-query.svg" alt="TanStack Query">
     </td>
