@@ -21,60 +21,81 @@
 
 ## 🛠️ <strong>Tech stack</strong>
 
-### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-8B949E?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+<table align="center" width="75%">
+  <tr>
+    <td width="33.33%" valign="top">
+      <h3>Languages</h3>
+      <img src="./badges/typescript.svg" alt="TypeScript">
+      <img src="./badges/javascript.svg" alt="JavaScript">
+      <img src="./badges/python.svg" alt="Python">
+      <img src="./badges/csharp.svg" alt="C#"><br>
+      <img src="./badges/swift.svg" alt="Swift">
+      <img src="./badges/sql.svg" alt="SQL">
+      <img src="./badges/html.svg" alt="HTML">
+      <img src="./badges/css.svg" alt="CSS">
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Backend, APIs, and data</h3>
+      <img src="./badges/dotnet.svg" alt=".NET">
+      <img src="./badges/aspnet-core.svg" alt="ASP.NET Core">
+      <img src="./badges/nodejs.svg" alt="Node.js"><br>
+      <img src="./badges/cloudflare-workers.svg" alt="Cloudflare Workers">
+      <img src="./badges/rest-apis.svg" alt="REST APIs">
+      <img src="./badges/openapi.svg" alt="OpenAPI"><br>
+      <img src="./badges/jwt.svg" alt="JWT">
+      <img src="./badges/postgresql.svg" alt="PostgreSQL">
+      <img src="./badges/ef-core.svg" alt="Entity Framework Core"><br>
+      <img src="./badges/neon.svg" alt="Neon">
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Testing, tools, and delivery</h3>
+      <img src="./badges/docker.svg" alt="Docker">
+      <img src="./badges/git.svg" alt="Git">
+      <img src="./badges/github-actions.svg" alt="GitHub Actions"><br>
+      <img src="./badges/vitest.svg" alt="Vitest">
+      <img src="./badges/playwright.svg" alt="Playwright">
+      <img src="./badges/eslint.svg" alt="ESLint"><br>
+      <img src="./badges/wrangler.svg" alt="Wrangler">
+      <img src="./badges/xcode.svg" alt="Xcode">
+      <img src="./badges/xunit.svg" alt="xUnit"><br>
+      <img src="./badges/render.svg" alt="Render">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Frontend and mobile</h3>
+      <img src="./badges/react.svg" alt="React">
+      <img src="./badges/vite.svg" alt="Vite">
+      <img src="./badges/tailwind-css.svg" alt="Tailwind CSS"><br>
+      <img src="./badges/pwa.svg" alt="PWA">
+      <img src="./badges/swiftui.svg" alt="SwiftUI">
+      <img src="./badges/webgl.svg" alt="WebGL"><br>
+      <img src="./badges/react-router.svg" alt="React Router">
+      <img src="./badges/tanstack-query.svg" alt="TanStack Query">
+    </td>
+    <td valign="top">
+      <h3>AI and automation</h3>
+      <img src="./badges/llm-integrations.svg" alt="LLM integrations">
+      <img src="./badges/groq.svg" alt="Groq">
+      <img src="./badges/transformers-js.svg" alt="Transformers.js"><br>
+      <img src="./badges/web-workers.svg" alt="Web Workers">
+      <img src="./badges/browser-extensions.svg" alt="Browser extensions"><br>
+      <img src="./badges/manifest-v3.svg" alt="Manifest V3">
+      <img src="./badges/dom-automation.svg" alt="DOM automation">
+    </td>
+    <td valign="top">
+      <h3>Currently expanding into</h3>
+      <img src="./badges/java.svg" alt="Java">
+      <img src="./badges/kotlin.svg" alt="Kotlin">
+      <img src="./badges/go.svg" alt="Go"><br>
+      <img src="./badges/angular.svg" alt="Angular">
+      <img src="./badges/vue.svg" alt="Vue">
+    </td>
+  </tr>
+</table>
 
-### Frontend and mobile
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
-### Backend, APIs, and data
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-26A69A?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logoColor=111)
-
-### AI and automation
-![LLM integrations](https://img.shields.io/badge/LLM_Integrations-412991?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
-![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Web Workers](https://img.shields.io/badge/Web_Workers-3178C6?style=flat-square)
-![Browser extensions](https://img.shields.io/badge/Browser_Extensions-4285F4?style=flat-square)
-![Manifest V3](https://img.shields.io/badge/Manifest_V3-34A853?style=flat-square)
-![DOM automation](https://img.shields.io/badge/DOM_Automation-6C757D?style=flat-square)
-
-### Testing, tools, and delivery
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-![Wrangler](https://img.shields.io/badge/Wrangler-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=111)
-
-🛠️ **Currently expanding into:** Java · Kotlin · Go · Angular · Vue<br><br>
+<br>
 
 ## <strong>Selected work</strong>
 <table>
