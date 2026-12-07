@@ -136,26 +136,6 @@ I also build CRM enhancements, browser extensions, userscripts, and integrations
 
 The projects in my portfolio span web apps, native iOS, APIs, AI integrations, and browser automation.
 
-
-## 📸 Project screenshots
-
-<p align="center">
-  <img src="./assets/screenshots/shifty-demo.png" alt="Shifty fictional shift-planning demo with role-based scheduling and AI-assisted suggestions" width="100%">
-</p>
-<p align="center"><em>Shifty’s role-based shift-planning demo with AI-assisted scheduling.</em></p>
-
-<p align="center">
-  <img src="./assets/screenshots/pharmacy-finder-dark.png" alt="Pharmacy Finder desktop web app in dark theme, showing nearby pharmacy results" width="49%">
-  <img src="./assets/screenshots/pharmacy-finder-light.png" alt="Pharmacy Finder desktop web app in light theme, showing nearby pharmacy results" width="49%">
-</p>
-<p align="center"><em>Pharmacy Finder’s desktop web app in dark and light themes.</em></p>
-
-<p align="center">
-  <img src="./assets/screenshots/portfolio-home.png" alt="Juho Hiltunen portfolio website desktop homepage" width="49%">
-  <img src="./assets/screenshots/knowdium-home.png" alt="Knowdium English-language trivia game desktop homepage" width="49%">
-</p>
-<p align="center"><em>Portfolio homepage and Knowdium’s English-language home page.</em></p>
-
 ## 🧠 How I work
 
 - I understand the user, workflow, and constraints before choosing an implementation.
@@ -169,11 +149,11 @@ Finnish · English · Russian
 
 <div align="center">
 
-### Building something useful? Let's talk.
+## Building something useful? Let's talk.
 
-[🌐 Portfolio](https://hiltunenjuho.github.io/) ·
-[💼 LinkedIn](https://www.linkedin.com/in/hiltunenjuho/) ·
-[✉️ Email](mailto:juho.m.hiltunen@gmail.com)
+### [📁 Portfolio](https://hiltunenjuho.github.io/) ·
+### [💼 LinkedIn](https://www.linkedin.com/in/hiltunenjuho/) ·
+### [✉️ Email](mailto:juho.m.hiltunen@gmail.com)
 
 <img src="./assets/logo_transparent_corners.png" alt="Juho Hiltunen logo" width="50%">
 
