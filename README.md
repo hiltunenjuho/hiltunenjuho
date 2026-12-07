@@ -149,11 +149,9 @@ Finnish · English · Russian
 
 <div align="center">
 
-## Building something useful? Let's talk.
+# Building something useful? Let's talk.
 
-### [📁 Portfolio](https://hiltunenjuho.github.io/) ·
-### [💼 LinkedIn](https://www.linkedin.com/in/hiltunenjuho/) ·
-### [✉️ Email](mailto:juho.m.hiltunen@gmail.com)
+## [📁 Portfolio](https://hiltunenjuho.github.io/) · [💼 LinkedIn](https://www.linkedin.com/in/hiltunenjuho/) · [✉️ Email](mailto:juho.m.hiltunen@gmail.com)
 
 <img src="./assets/logo_transparent_corners.png" alt="Juho Hiltunen logo" width="50%">
 
