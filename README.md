@@ -23,71 +23,75 @@
 
 <table width="100%">
   <tr>
-    <td width="33.33%" valign="top">
+    <td width="50%" valign="top">
       <h3>Languages</h3>
-      <img src="./badges/typescript.svg" alt="TypeScript">
-      <img src="./badges/javascript.svg" alt="JavaScript">
-      <img src="./badges/python.svg" alt="Python">
-      <img src="./badges/csharp.svg" alt="C#"><br>
-      <img src="./badges/swift.svg" alt="Swift">
-      <img src="./badges/sql.svg" alt="SQL">
-      <img src="./badges/html.svg" alt="HTML">
-      <img src="./badges/css.svg" alt="CSS">
-    </td>
-    <td width="33.33%" valign="top">
-      <h3>Backend, APIs, and data</h3>
-      <img src="./badges/dotnet.svg" alt=".NET">
-      <img src="./badges/aspnet-core.svg" alt="ASP.NET Core">
-      <img src="./badges/nodejs.svg" alt="Node.js"><br>
-      <img src="./badges/cloudflare-workers.svg" alt="Cloudflare Workers">
-      <img src="./badges/rest-apis.svg" alt="REST APIs">
-      <img src="./badges/openapi.svg" alt="OpenAPI"><br>
-      <img src="./badges/jwt.svg" alt="JWT">
-      <img src="./badges/postgresql.svg" alt="PostgreSQL">
-      <img src="./badges/ef-core.svg" alt="Entity Framework Core"><br>
-      <img src="./badges/neon.svg" alt="Neon">
-    </td>
-    <td width="33.33%" valign="top">
-      <h3>Testing, tools, and delivery</h3>
-      <img src="./badges/docker.svg" alt="Docker"> <img src="./badges/github-actions.svg" alt="GitHub Actions"><br>
-      <img src="./badges/git.svg" alt="Git">
-      <img src="./badges/vitest.svg" alt="Vitest">
-      <img src="./badges/playwright.svg" alt="Playwright">
-      <img src="./badges/eslint.svg" alt="ESLint"><br>
-      <img src="./badges/wrangler.svg" alt="Wrangler">
-      <img src="./badges/xcode.svg" alt="Xcode">
-      <img src="./badges/xunit.svg" alt="xUnit"><br>
-      <img src="./badges/render.svg" alt="Render">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
+      <p>
+        <img src="./badges/typescript.svg" alt="TypeScript">
+        <img src="./badges/python.svg" alt="Python">
+        <img src="./badges/javascript.svg" alt="JavaScript">
+        <img src="./badges/csharp.svg" alt="C#">
+        <img src="./badges/sql.svg" alt="SQL">
+        <img src="./badges/swift.svg" alt="Swift">
+        <img src="./badges/html.svg" alt="HTML">
+        <img src="./badges/css.svg" alt="CSS">
+      </p>
       <h3>Frontend and mobile</h3>
-      <img src="./badges/react.svg" alt="React">
-      <img src="./badges/vite.svg" alt="Vite">
-      <img src="./badges/swiftui.svg" alt="SwiftUI"><br>
-      <img src="./badges/tailwind-css.svg" alt="Tailwind CSS"> <img src="./badges/pwa.svg" alt="PWA"><br>
-      <img src="./badges/webgl.svg" alt="WebGL">
-      <img src="./badges/react-router.svg" alt="React Router">
-      <img src="./badges/tanstack-query.svg" alt="TanStack Query">
-    </td>
-    <td valign="top">
+      <p>
+        <img src="./badges/react.svg" alt="React">
+        <img src="./badges/tailwind-css.svg" alt="Tailwind CSS">
+        <img src="./badges/vite.svg" alt="Vite">
+        <img src="./badges/tanstack-query.svg" alt="TanStack Query">
+        <img src="./badges/react-router.svg" alt="React Router">
+        <img src="./badges/pwa.svg" alt="PWA">
+        <img src="./badges/swiftui.svg" alt="SwiftUI">
+        <img src="./badges/webgl.svg" alt="WebGL">
+      </p>
       <h3>AI and automation</h3>
-      <img src="./badges/llm-integrations.svg" alt="LLM integrations">
-      <img src="./badges/groq.svg" alt="Groq">
-      <img src="./badges/transformers-js.svg" alt="Transformers.js"><br>
-      <img src="./badges/web-workers.svg" alt="Web Workers">
-      <img src="./badges/browser-extensions.svg" alt="Browser extensions"><br>
-      <img src="./badges/manifest-v3.svg" alt="Manifest V3">
-      <img src="./badges/dom-automation.svg" alt="DOM automation">
+      <p>
+        <img src="./badges/llm-integrations.svg" alt="LLM Integrations">
+        <img src="./badges/transformers-js.svg" alt="Transformers.js">
+        <img src="./badges/groq.svg" alt="Groq">
+        <img src="./badges/browser-extensions.svg" alt="Browser Extensions">
+        <img src="./badges/web-workers.svg" alt="Web Workers">
+        <img src="./badges/manifest-v3.svg" alt="Manifest V3">
+        <img src="./badges/dom-automation.svg" alt="DOM Automation">
+      </p>
     </td>
-    <td valign="top">
+    <td width="50%" valign="top">
+      <h3>Backend, APIs, and data</h3>
+      <p>
+        <img src="./badges/nodejs.svg" alt="Node.js">
+        <img src="./badges/postgresql.svg" alt="PostgreSQL">
+        <img src="./badges/dotnet.svg" alt=".NET">
+        <img src="./badges/aspnet-core.svg" alt="ASP.NET Core">
+        <img src="./badges/rest-apis.svg" alt="REST APIs">
+        <img src="./badges/cloudflare-workers.svg" alt="Cloudflare Workers">
+        <img src="./badges/ef-core.svg" alt="Entity Framework Core">
+        <img src="./badges/openapi.svg" alt="OpenAPI">
+        <img src="./badges/jwt.svg" alt="JWT">
+        <img src="./badges/neon.svg" alt="Neon">
+      </p>
+      <h3>Testing, tools, and delivery</h3>
+      <p>
+        <img src="./badges/docker.svg" alt="Docker">
+        <img src="./badges/git.svg" alt="Git">
+        <img src="./badges/github-actions.svg" alt="GitHub Actions">
+        <img src="./badges/playwright.svg" alt="Playwright">
+        <img src="./badges/vitest.svg" alt="Vitest">
+        <img src="./badges/eslint.svg" alt="ESLint">
+        <img src="./badges/xunit.svg" alt="xUnit">
+        <img src="./badges/wrangler.svg" alt="Wrangler">
+        <img src="./badges/xcode.svg" alt="Xcode">
+        <img src="./badges/render.svg" alt="Render">
+      </p>
       <h3>Currently expanding into</h3>
-      <img src="./badges/java.svg" alt="Java">
-      <img src="./badges/kotlin.svg" alt="Kotlin">
-      <img src="./badges/go.svg" alt="Go"><br>
-      <img src="./badges/angular.svg" alt="Angular">
-      <img src="./badges/vue.svg" alt="Vue">
+      <p>
+        <img src="./badges/go.svg" alt="Go">
+        <img src="./badges/java.svg" alt="Java">
+        <img src="./badges/kotlin.svg" alt="Kotlin">
+        <img src="./badges/angular.svg" alt="Angular">
+        <img src="./badges/vue.svg" alt="Vue">
+      </p>
     </td>
   </tr>
 </table>

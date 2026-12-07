@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="66" height="26" viewBox="0 0 66 26" role="img" aria-label="SQL">
-  <rect x="0.5" y="0.5" width="65" height="25" rx="12.5" fill="#8B949E" fill-opacity="0.14" stroke="#8B949E" stroke-opacity="0.45" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="32" viewBox="0 0 73 32" role="img" aria-label="SQL">
+  <rect x="0.5" y="0.5" width="72" height="31" rx="15.5" fill="#8B949E" fill-opacity="0.14" stroke="#8B949E" stroke-opacity="0.45" stroke-width="1"/>
   
-    <g transform="translate(12, 6) scale(0.5833333333333334)"><path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4zm0 2c3.87 0 6 1.5 6 2s-2.13 2-6 2-6-1.5-6-2 2.13-2 6-2zm0 14c-3.87 0-6-1.5-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23V17c0 .5-2.13 2-6 2zm0-5c-3.87 0-6-1.5-6-2V9.77C7.61 10.55 9.72 11 12 11s4.39-.45 6-1.23V12c0 .5-2.13 2-6 2z" fill="#8B949E"/></g>
-  <text x="32" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9">SQL</text>
+    <g transform="translate(14, 8) scale(0.6667)"><path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4zm0 2c3.87 0 6 1.5 6 2s-2.13 2-6 2-6-1.5-6-2 2.13-2 6-2zm0 14c-3.87 0-6-1.5-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23V17c0 .5-2.13 2-6 2zm0-5c-3.87 0-6-1.5-6-2V9.77C7.61 10.55 9.72 11 12 11s4.39-.45 6-1.23V12c0 .5-2.13 2-6 2z" fill="#8B949E"/></g>
+  <text x="37" y="20.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#C9D1D9">SQL</text>
 </svg>
