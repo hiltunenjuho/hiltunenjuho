@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="132" height="26" viewBox="0 0 132 26" role="img" aria-label="LLM Integrations">
-  <rect x="0.5" y="0.5" width="131" height="25" rx="12.5" fill="#7C3AED" fill-opacity="0.14" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="26" viewBox="0 0 115 26" role="img" aria-label="LLM Integrations">
+  <rect x="0.5" y="0.5" width="114" height="25" rx="12.5" fill="#7C3AED" fill-opacity="0.14" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1"/>
   
-  <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7D8590">LLM Integrations</text>
+  <text x="12" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9">LLM Integrations</text>
 </svg>
